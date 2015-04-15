@@ -14,3 +14,6 @@ The Leonardo and Mega 2560 boards have USB built-in, and so present a virtual se
 The original Mega board does not have USB built-in, but it does have four UART ports.
 
 See http://arduino.cc/en/reference/serial
+
+### What needs to change to allow use of hardware serial ports?
+See [[Necessary changes to master library]]
